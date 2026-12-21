@@ -1,0 +1,15 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["config:recommended"],
+  "customManagers": [
+    {
+      "customType": "regex",
+      "description": "Alpine base image, IMAGE_BASE in build.sh",
+      "managerFilePatterns": ["/^build\\.sh$/"],
+      "matchStrings": [
+        "IMAGE_BASE=\"(?<depName>[^\"$:@\\s]+):(?<currentValue>[^\"@\\s]+)(?:@(?<currentDigest>sha256:[a-f0-9]+))?\""
+      ],
+      "datasourceTemplate": "docker"
+    }
+  ]
+}
