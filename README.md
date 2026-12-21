@@ -9,7 +9,7 @@ Example usage in `build.sh`:
 ```
 . volund/lib/core
 
-volund_image sh ghcr.io/nyren/volund-release/volund-builder-sh:0.3.0
+volund_image sh ghcr.io/nyren/volund-release/volund-builder-sh:0.4.0
 
 init() {
     volund_script sh "demo" << VOLUND_EOF
